@@ -1,0 +1,38 @@
+
+SPICE GARDEN – RESTAURANT LANDING PAGE
+PROJECT NOTES
+
+Purpose:
+- This project is a demo restaurant landing page.
+- It shows how a small local restaurant can have an online presence.
+- Built for portfolio and learning purposes.
+
+What this project includes:
+- React + Vite setup
+- Navbar with smooth scrolling
+- Hero section with background image
+- Menu section with food images and prices
+- Google Maps embedded location
+- Fully responsive design
+- Deployed using Vercel
+
+Why this project is useful:
+- Demonstrates frontend development skills
+- Shows component-based React structure
+- Uses real-world features (menu, map, responsiveness)
+- Suitable for beginner/junior portfolio
+
+How to run the project:
+1. Open terminal in project folder
+2. Run: npm install
+3. Run: npm run dev
+4. Open browser at http://localhost:5173
+
+Deployment:
+- Code is hosted on GitHub
+- Live website deployed on Vercel
+
+Notes:
+- This is a sample/demo project
+- Images and location are for demonstration only
+- Can be extended with ordering or WhatsApp button in future

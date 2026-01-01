@@ -16,7 +16,7 @@ function Menu() {
 
         <div className="menu-card">
           <img
-            src="https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+            src="https://www.neetapatel.com.au/wp-content/uploads/2024/12/Idli-Sambar-02-980x551.jpg"
             alt="Idli Sambar"
           />
           <h3>Idli Sambar</h3>
@@ -26,7 +26,7 @@ function Menu() {
 
         <div className="menu-card">
           <img
-            src="https://images.unsplash.com/photo-1628294895950-9805252327bc"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Medu_Vadas.JPG/960px-Medu_Vadas.JPG"
             alt="Vada"
           />
           <h3>Vada</h3>
